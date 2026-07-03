@@ -1,0 +1,12 @@
+data/
+data.pickle
+model.p
+__pycache__/
+*.pyc
+.venv/
+venv/
+myvenv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
